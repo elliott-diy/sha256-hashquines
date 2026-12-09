@@ -5,3 +5,7 @@ A small collection of SHA-256 hashquines I've been messing with. Each file displ
 ![SVG Example](hashme.svg)
 
 **SHA-256**: 8B781BB56C2EEA04EAA05228C5B35EFAB1C9BF590E87F019C09633023D561D5C
+
+## MP4:
+
+## WebP:
