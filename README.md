@@ -8,6 +8,5 @@ A small collection of SHA-256 hashquines I've been messing with. Each file displ
 
 ## MP4:
 
-https://github.com/elliott-diy/sha256-hashquines/raw/refs/heads/main/buggy-hashquine.mp4
 
 ## WebP:
