@@ -10,3 +10,4 @@ A small collection of SHA-256 hashquines I've been messing with. Each file displ
 
 
 ## WebP:
+![WebP Example](hashme.webp)
